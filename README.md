@@ -5,8 +5,7 @@
   </a>
 </p>
 
-Soy un desarrollador web apasionado por crear soluciones modernas y eficientes.  
-Me especializo tanto en **frontend** como en **backend**, y disfruto aprender nuevas tecnologías para ampliar mis habilidades.
+Aficionado a la informática :)
 
 [![Fedora](https://img.shields.io/badge/Fedora-51A2DA?logo=fedora&logoColor=fff)](#)
 
